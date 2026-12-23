@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UTSARANG (उत्सरंग) — Har Mauke Ka Apna Rang</title>
+    <meta
+      name="description"
+      content="Har Mauke Ka Apna Rang — Centralized opportunity hub for CSE B.Tech students to discover free certifications, hackathons, technical events, workshops, and internships."
+    />
+    <meta property="og:title" content="UTSARANG (उत्सरंग) — Har Mauke Ka Apna Rang" />
+    <meta
+      property="og:description"
+      content="Centralized opportunity hub for CSE B.Tech students covering free certifications, hackathons, technical workshops, and internships with automated weekly discovery."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('utsarang_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#f8f8f7] text-[#0a0a0b] dark:bg-[#0a0a0b] dark:text-[#fafafa] antialiased selection:bg-neutral-900/15 selection:text-neutral-950 dark:selection:bg-white/20 dark:selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

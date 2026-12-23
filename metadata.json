@@ -1,0 +1,6 @@
+{
+  "name": "UTSARANG (उत्सरंग)",
+  "description": "Har Mauke Ka Apna Rang — Centralized opportunity hub for CSE B.Tech students to discover free certifications, hackathons, technical events, workshops, and internships.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
